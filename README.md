@@ -70,6 +70,11 @@ Repository for Machine Learning class notes, practical implementations, datasets
   - Multi-class classification on the Iris dataset using `SVC` (`decision_function_shape='ovr'`) and `LabelEncoder`
   - Hyperparameter tuning with `GridSearchCV` (`cv=5`) across `C`, `kernel` (`linear`, `rbf`, `sigmoid`), and `gamma` (`auto`, `scale`)
 
+- **[Class 16: Product Sales EDA, RBF SVM Pipeline & Decision Tree Concepts](class-16.ipynb)**
+  - Comprehensive EDA on the Product Sales dataset (pie charts, bar plots, boxplots, variance spread, and scatter plots across categories)
+  - Multi-class classification pipeline (`StandardScaler` + `SVC` with RBF kernel)
+  - Decision Tree fundamentals: Entropy, Gini Index, and Information Gain (`DecisionTreeClassifier`)
+
 ---
 
 ## 📂 Datasets & Models
