@@ -89,6 +89,7 @@ Repository for Machine Learning class notes, practical implementations, datasets
 - **[`train_u6lujuX_CVtuZ9i.csv`](train_u6lujuX_CVtuZ9i.csv)** - Training dataset for loan prediction.
 - **[`test_Y3wMUE5_7gLdaTN.csv`](test_Y3wMUE5_7gLdaTN.csv)** - Testing dataset for loan prediction.
 - **[`Wholesale customers data.csv`](Wholesale%20customers%20data.csv)** - Wholesale customers annual spending dataset across product categories.
+- **[`dynamic_supply_chain_logistics_dataset.csv`](dynamic_supply_chain_logistics_dataset.csv)** - Supply chain logistics dataset with port congestion, operational metrics, and risk classification.
 - **[`logistic_regression.pkl`](logistic_regression.pkl)** - Serialized, pre-trained Logistic Regression model saved with `joblib`.
 - **[`gb.pkl`](gb.pkl)** - Serialized, pre-trained Gaussian Naive Bayes (`GaussianNB`) model.
 
