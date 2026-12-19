@@ -75,6 +75,10 @@ Repository for Machine Learning class notes, practical implementations, datasets
   - Multi-class classification pipeline (`StandardScaler` + `SVC` with RBF kernel)
   - Decision Tree fundamentals: Entropy, Gini Index, and Information Gain (`DecisionTreeClassifier`)
 
+- **[Class 17: Decision Tree Classifier & Tree Theory](class17.ipynb)**
+  - Detailed notes on Decision Tree mechanics: Entropy, Gini Index, Information Gain, splitting workflow, and Pruning
+  - Implementation of `DecisionTreeClassifier` (`splitter='random'`) on the Titanic dataset
+
 ---
 
 ## 📂 Datasets & Models
